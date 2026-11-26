@@ -87,7 +87,7 @@ characters = [
     "👹 Toji Fushiguro",
     "🐙 Dagon",
     "🦾 Eiji Urushi",
-    "🏮 Yu Haibara"
+    "🏮 Yu Haibara",
     "🤝 Yuji Itadori and Megumi Fushiguro"
 ]
 # =========================
