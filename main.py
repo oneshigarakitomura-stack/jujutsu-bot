@@ -87,7 +87,8 @@ characters = [
     "👹 Toji Fushiguro",
     "🐙 Dagon",
     "🦾 Eiji Urushi",
-    "🏮 Burning Passion"
+    "🏮 Yu Haibara"
+    "🤝 Yuji Itadori and Megumi Fushiguro"
 ]
 # =========================
 # Clean Character Name
@@ -97,7 +98,7 @@ def clean_name(name):
 
     emojis = (
         "👊⚡🐺🔨🗡🐍🐼💪🏹🧹🔫🤖🌸🕶🩺🧸📋🥋"
-        "🌋🌿🦋👴💰🎒🧠👑🏯❄️🎯🌌⚔️🩸🌊🖤🥷👹🐙🦾🏮"
+        "🌋🌿🦋👴💰🎒🧠👑🏯❄️🎯🌌⚔️🩸🌊🖤🥷👹🐙🦾🏮🤝"
     )
 
     for emoji in emojis:
